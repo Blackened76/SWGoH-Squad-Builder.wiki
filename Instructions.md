@@ -23,4 +23,7 @@ Next, enter your "Ally Code" in cell "F4" and check the box in "B4".  This optio
 
 After all credentials are entered, click the "refresh" image to the right in the "coreSetup" tab.  This process may take a few minutes, so please let it finish before you attempt to use the sheet.
 
-Switch to the "Team Builder" tab..."	
+Switch to the "Team Builder" tab..."
+
+## Submit Recommendations To Discord
+Coming soon!
