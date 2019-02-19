@@ -47,3 +47,13 @@ Create and save your own squads (with multiple sub leaders as well as sub suppor
 
 ## On-screen navigation tips
 My most recent addition is the On-Screen navigation tips that helps guide you through, not only how to use the sheet in each mode, but also how to setup the sheet to maximize it's performance.
+
+## Updates
+Many updates, including new characters as well as the core squads and counter squads are updated remotely.  So there's no need to create a new copy of the sheet.
+
+When there is a major patch/update, multiple warnings will appear with links to make a fresh copy.  In addition, there is also a communication window at the bottom where I'm able to drop notes to let users know the status of the sheet and when they might expect a revision.
+
+## That's about it!
+Thanks for reading all of this!  This has been a really fun project for me to tackle and I appreciate all of you that helped put it together as well as those who helped test it out and make it better.  It's all just to make the game a little more fun.
+
+@Blackened
