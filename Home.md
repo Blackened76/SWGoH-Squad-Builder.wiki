@@ -7,7 +7,7 @@ The SWGoH Squad Builder spreadsheet is a multi-use tool for the mobile game "Sta
 In short, it recommends hero squads for various modes of the game.
 
 ## **Features**
-* Multiple PvP Modes
+### * Multiple PvP Modes
 In any of the following modes, select from a vast array of predefined (and user added) squads and receive counter squad suggestions with strategy notes and, in some case, video or discussion links.
   * Arena
   * Grand Arena
