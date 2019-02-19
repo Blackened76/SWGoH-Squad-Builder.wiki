@@ -10,8 +10,11 @@ In short, it recommends hero squads for various modes of the game.
 ### Download Player Data
 Download yours, your opponent's or your entire guild's player data!
 
-Compare your squad's stats side-by-side with an opponent or just a guildmate.  
+Compare your squad's stats side-by-side with an opponent or guildmate.  
 > Player data is retrieved using both SWGoH.gg and SWGoH.help APIs thanks to PopGoesThaWza's Core Sheet!
+## Filter Heroes
+There are several useful ways to filter your downloaded rosters which comes in handy during Territory Wars especially.
+* Filter by galactic Power - The standard, and TW minimum, is 6,000 GP.  But what if your guild has higher standards and you don't want any units lower than 15k GP?  Just set the filter, and all units below the threshold are removed from availability.
 
 ### Multiple PvP Modes
 In any of the following modes, select from a vast array of predefined (and user added) squads and receive counter squad suggestions with strategy notes and, in some cases, video or discussion links.
