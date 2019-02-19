@@ -9,10 +9,10 @@ In short, it recommends hero squads for various modes of the game.
 ## **Features**
 * Multiple PvP Modes
   * Arena
-* Grand Arena
-Territory Wars
-PvE Modes
-Events
-Quests
-Raids
-Territory Battles
+  * Grand Arena
+  * Territory Wars
+* PvE Modes
+  * Events
+  * Quests
+  * Raids
+  * Territory Battles
