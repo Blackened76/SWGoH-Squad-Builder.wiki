@@ -7,4 +7,12 @@ The SWGoH Squad Builder spreadsheet is a multi-use tool for the mobile game "Sta
 In short, it recommends hero squads for various modes of the game.
 
 ## **Features**
-* Multiple Modes: PvP (Arena, Grand Arena & Territory Wars) as well as PvE (Events, Quests, Raids & Territory Battles)
+* Multiple PvP Modes
+Arena
+Grand Arena
+Territory Wars
+PvE Modes
+Events
+Quests
+Raids
+Territory Battles
