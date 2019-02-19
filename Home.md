@@ -15,7 +15,7 @@ Compare your squad's stats side-by-side with an opponent or guildmate.
 ## Filter Heroes
 There are several useful ways to filter your downloaded rosters which comes in handy during Territory Wars especially.
 * **Filter by galactic Power** - The standard, and TW minimum, is 6,000 GP.  But what if your guild has higher standards and you don't want any units lower than 15k GP?  Just set the filter, and all units below the threshold are removed from availability.
-* **Automatically or manually exclude certain heroes ** - Remember when CG pulled that stunt and excluded some of our best characters from our available rosters?  That's covered as well!  Your sheet will automatically update with the next list of excluded heroes.  But even if there isn't a mandatory exclusion, you can turn off the automatic update and manually exclude any heroes you just don't want to sift through.
+* **Automatically or manually exclude certain heroes** - Remember when CG pulled that stunt and excluded some of our best characters from our available rosters?  That's covered as well!  Your sheet will automatically update with the next list of excluded heroes.  But even if there isn't a mandatory exclusion, you can turn off the automatic update and manually exclude any heroes you just don't want to sift through.
 
 ### Multiple PvP Modes
 In any of the following modes, select from a vast array of predefined (and user added) squads and receive counter squad suggestions with strategy notes and, in some cases, video or discussion links.
