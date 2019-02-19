@@ -10,6 +10,9 @@ In short, it recommends hero squads for various modes of the game.
 ### Download Player Data
 Download yours, your opponent's or your entire guild's player data!
 
+Compare your squad's stats side-by-side with an opponent or just a guildmate.  
+> Player data is retrieved using both SWGoH.gg and SWGoH.help APIs.
+
 ### Multiple PvP Modes
 In any of the following modes, select from a vast array of predefined (and user added) squads and receive counter squad suggestions with strategy notes and, in some cases, video or discussion links.
   * Arena
