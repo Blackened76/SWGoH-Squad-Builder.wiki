@@ -41,3 +41,9 @@ There are also _several_ suggested squads for upcoming character events as well 
 * Territory War
 * Grand Arena
 * Character Events
+
+## Squad Management
+Create and save your own squads (with multiple sub leaders as well as sub support units) and counter squads with your own notes.
+
+## On-screen navigation tips
+My most recent addition is the On-Screen navigation tips that helps guide you through, not only how to use the sheet in each mode, but also how to setup the sheet to maximize it's performance.
