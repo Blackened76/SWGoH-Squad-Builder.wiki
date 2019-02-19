@@ -30,5 +30,14 @@ There are also _several_ suggested squads for upcoming character events as well 
   * Raids
   * Territory Battles
 
-### Character Filters
-Filter your
+### Schedule
+* Your guild reset - As well as the current guild activity and what to save for to maximize guild rewards.
+* Squad arena payout countdown
+* Fleet arena payout countdown
+* All three raids! - Separate countdown timers for each raid, just as a reminder that it may be closer than you realized.
+
+### Upcoming Events Calendar
+* Territory Battle
+* Territory War
+* Grand Arena
+* Character Events
