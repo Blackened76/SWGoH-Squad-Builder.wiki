@@ -1,2 +1,2 @@
 # Welcome to the SWGoH-Squad-Builder wiki!
-![Pic](https://photos.google.com/photo/AF1QipN-eg2X4d1dmZKRQBW8XV9Wb-drtbay7qtoEjI0)
+![test](https://photos.google.com/share/AF1QipO59_1mr4-4i2xVCYtIvNwvTPt_JLiTbCWo1C0-vwLDfilmzKmz-8zqNKqNT0dQhA/photo/AF1QipPfRlsB5ujyrgp7a3fihdh3XtcI8BgkqejEzlVn?key=WjZWSGRQZ0drc0lxQ0JxbDFjYnZRNzJxZHY0WkpB)
